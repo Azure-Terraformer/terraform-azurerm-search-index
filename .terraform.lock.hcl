@@ -6,6 +6,7 @@ provider "registry.terraform.io/devops-rob/terracurl" {
   constraints = "~> 2.1"
   hashes = [
     "h1:RY+mLsFOrgzoEEle4uROwI6c3HVSyTTcK2lW0ZFPOVg=",
+    "h1:uHvOLcpr/lkCHjY6/0UQllB66gX3NAWA+XLXAh2MoKw=",
     "zh:1ae8588d83a3ee3f270788207643fb435f4bb7cbf194edfa8c5c1628c2bf7d76",
     "zh:3bcc038010c63a00867d467494d328f821887b5c44e2eaaf54144184c4251ee1",
     "zh:73eafa4d6aefc2fed5d430bfd779bfadc03722d68d65ffb276079696c4bc5529",
@@ -20,6 +21,7 @@ provider "registry.terraform.io/hashicorp/azurerm" {
   constraints = "~> 4.38.0"
   hashes = [
     "h1:MV45L+OKw7+UrxI9SczAllqrAZjQomKKJbhSwIlkmYA=",
+    "h1:YdwGzWX888zI/vp5nBTCks20+AxpBWPKEj2l/wRJHx8=",
     "zh:2d4085678cad85782b0097d2f1d03d96862deb3684b14a1125bd46b36091fd30",
     "zh:3fe8037a4e94bc694caca4a68c0e15436dedc91b70aa95a06e2770e3e8dde6df",
     "zh:4178b3783fca42ebac4435db3531bd23069723caf1509b0e915c524a4dee25d3",
@@ -39,6 +41,7 @@ provider "registry.terraform.io/hashicorp/time" {
   version     = "0.13.1"
   constraints = "~> 0.13.1"
   hashes = [
+    "h1:5l8PAnxPdoUPqNPuv1dAr3efcCCtSCnY+Vj2nSGkQmw=",
     "h1:ZT5ppCNIModqk3iOkVt5my8b8yBHmDpl663JtXAIRqM=",
     "zh:02cb9aab1002f0f2a94a4f85acec8893297dc75915f7404c165983f720a54b74",
     "zh:04429b2b31a492d19e5ecf999b116d396dac0b24bba0d0fb19ecaefe193fdb8f",

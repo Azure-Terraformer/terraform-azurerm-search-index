@@ -3,7 +3,7 @@ data "azurerm_client_config" "current" {}
 # KeyVault - Where the Service Principal with access to the Search service credentials are stored
 data "azurerm_key_vault" "main" {
   name                = var.keyvault.name
-  resource_group_name = var.keyvault.resource_group_name
+  resource_group_name = var.keyvault.resource_group
 }
 
 data "azurerm_key_vault_secret" "search_client_id" {

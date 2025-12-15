@@ -1,3 +1,4 @@
+
 resource "terracurl_request" "create_search_index" {
   name   = var.index_name
   method = "POST"
@@ -9,22 +10,17 @@ resource "terracurl_request" "create_search_index" {
   }
 
   # The request body is exactly the JSON you provided
-  request_body = jsonencode({
-    name         = var.index_name
-    fields       = var.fields
-    vectorSearch = var.vector_search
-    semantic     = var.semantic
-  })
+  request_body = var.request_body
 
   # Accept 201/200 as success
-  response_codes = [200, 201]
+  response_codes = [200, 201, 204]
 
   # Ensure the token is available first (if it’s another terracurl_request)
   # depends_on = [terracurl_request.aad_token]
 
   # --- Destroy semantics: DELETE the index
   destroy_method = "DELETE"
-  destroy_url    = "${var.search_service_endpoint}/indexes/${local.index_name}?api-version=2023-11-01"
+  destroy_url    = "${var.search_service_endpoint}/indexes/${var.index_name}?api-version=2025-09-01"
   destroy_headers = {
     Authorization = "Bearer ${local.aad_access_token}"
   }
