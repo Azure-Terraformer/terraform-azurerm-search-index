@@ -1,10 +1,10 @@
 search = {
-  name           = "srch-6aic84gsro"
-  resource_group = "rg-ro-contract-engine-backend-dev-westus3"
+  name           = "srch-bar"
+  resource_group = "rg-foo"
 }
 keyvault = {
-  name           = "kv-z826obfd"
-  resource_group = "rg-ro-contract-engine-devops-dev-shared"
+  name           = "kv-bar"
+  resource_group = "rg-foo"
 }
 secrets = {
   client_id     = "search-app-client-id"
